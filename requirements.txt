@@ -1,0 +1,27 @@
+# ─────────────────────────────────────────────
+# VoiceTranslate — Python Dependencies
+# ─────────────────────────────────────────────
+# Install with:  pip install -r requirements.txt
+# Python 3.9+ is recommended.
+
+# Web framework
+streamlit>=1.35.0
+
+# Speech recognition (Google Web Speech API backend)
+SpeechRecognition>=3.10.4
+
+# Audio conversion for non-WAV formats (MP3, M4A, FLAC)
+# Requires system-level ffmpeg: https://ffmpeg.org/download.html
+pydub>=0.25.1
+
+# Translation engine (Google Translate via deep-translator)
+deep-translator>=1.11.4
+
+# Automatic language detection
+langdetect>=1.0.9
+
+# PyAudio — microphone input (platform notes below)
+# macOS:   brew install portaudio && pip install pyaudio
+# Ubuntu:  sudo apt install portaudio19-dev && pip install pyaudio
+# Windows: pip install pyaudio  (pre-built wheels usually work)
+pyaudio>=0.2.14
